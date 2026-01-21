@@ -1,0 +1,7 @@
+ticker,date_only,expiration_date,underlying_symbol,option_type,strike,volume,open_price,close_price,otm_pct,ITM,premium,premium_yield_pct,premium_low,premium_yield_pct_low,high_price,low_price,transactions,window_start,days_to_expiry,time_remaining_category,fedfunds_rate,mid_price,high_yield_pct,underlying_open,underlying_close,underlying_high,underlying_low,underlying_spot,underlying_close_at_expiry,underlying_high_at_expiry,underlying_spot_at_expiry
+O:SNOW170217C00020000,2017-01-17,2017-02-17,SNOW,C,20.0,10,1.2,1.2,,NO,1.2,,1.2,,1.2,1.2,1,1484629200000000000,31,Monthly,0.02,1.2,,,,,,,,,
+O:SNOW170217C00017500,2017-01-19,2017-02-17,SNOW,C,17.5,3,3.36,3.36,,NO,3.36,,3.36,,3.36,3.36,1,1484802000000000000,29,Monthly,0.02,3.36,,,,,,,,,
+O:SNOW170317C00020000,2017-02-15,2017-03-17,SNOW,C,20.0,3,3.8,3.8,,NO,3.8,,3.8,,3.8,3.8,2,1487134800000000000,30,Monthly,0.02,3.8,,,,,,,,,
+O:SNOW170421C00025000,2017-03-23,2017-04-21,SNOW,C,25.0,20,0.45,0.45,,NO,0.45,,0.45,,0.45,0.45,2,1490241600000000000,29,Monthly,0.02,0.45,,,,,,,,,
+O:SNOW170421C00022500,2017-03-24,2017-04-21,SNOW,C,22.5,2,1.85,1.85,,NO,1.85,,1.85,,1.85,1.85,1,1490328000000000000,28,Monthly,0.02,1.85,,,,,,,,,
+O:SNOW170519C00022500,2017-04-19,2017-05-19,SNOW,C,22.5,1,1.1,1.1,,NO,1.1,,1.1,,1.1,1.1,1,1492574400000000000,30,Monthly,0.02,1.1,,,,,,,,,
