@@ -99,8 +99,8 @@ def main():
     # Recalculate premium columns with estimated prices
     print("\n🔄 Recalculating premium and OTM columns...")
     
-    # Calculate OTM percentage - strike divided by underlying spot
-    df['otm_pct'] = ((df['strike'] / df['underlying_spot']) * 100).round(2)
+    # Calculate OTM percentage - ((strike - underlying_spot) / underlying_spot) * 100
+    df['otm_pct'] = (((df['strike'] - df['underlying_spot']) / df['underlying_spot']) * 100).round(2)
     
     # Recalculate ITM
     df['ITM'] = (df['strike'] < df['underlying_spot']).map({True: 'YES', False: 'NO'})

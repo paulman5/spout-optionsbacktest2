@@ -1,0 +1,490 @@
+====================================================================================================
+CALCULATING IV AND PROBABILITY ITM FOR TSLA MONTHLY FILES
+====================================================================================================
+Found 10 files to process
+
+
+====================================================================================================
+PROCESSING: 2016_options_pessimistic.csv
+====================================================================================================
+Total rows: 844
+Call options: 844
+Put options: 0
+
+IV missing before: 149
+Probability ITM missing before: 149
+
+Calculating IV and probability ITM...
+This may take a few minutes...
+
+  Processed 100 / 844 rows...
+
+====================================================================================================
+RESULTS
+====================================================================================================
+IV calculated: 0
+Probability ITM calculated: 0
+
+IV missing after: 149
+IV valid: 695 (82.3%)
+
+Probability ITM missing after: 149
+Probability ITM valid: 695 (82.3%)
+
+IV Statistics:
+  Mean: 2.4866 (248.66%)
+  Median: 1.5900 (159.00%)
+  Min: 0.6700 (67.00%)
+  Max: 10.0000 (1000.00%)
+
+Probability ITM Statistics:
+  Mean: 0.2644 (26.44%)
+  Median: 0.2500 (25.00%)
+  Min: 0.0000 (0.00%)
+  Max: 0.7400 (74.00%)
+
+Saving file...
+✅ Saved: python-boilerplate/data/TSLA/monthly/2016_options_pessimistic.csv
+
+
+====================================================================================================
+PROCESSING: 2017_options_pessimistic.csv
+====================================================================================================
+Total rows: 2,442
+Call options: 2,442
+Put options: 0
+
+IV missing before: 390
+Probability ITM missing before: 390
+
+Calculating IV and probability ITM...
+This may take a few minutes...
+
+  Processed 100 / 2,442 rows...
+  Processed 1,100 / 2,442 rows...
+  Processed 2,100 / 2,442 rows...
+
+====================================================================================================
+RESULTS
+====================================================================================================
+IV calculated: 0
+Probability ITM calculated: 0
+
+IV missing after: 390
+IV valid: 2,052 (84.0%)
+
+Probability ITM missing after: 390
+Probability ITM valid: 2,052 (84.0%)
+
+IV Statistics:
+  Mean: 2.3262 (232.62%)
+  Median: 1.4800 (148.00%)
+  Min: 0.4600 (46.00%)
+  Max: 10.0000 (1000.00%)
+
+Probability ITM Statistics:
+  Mean: 0.2648 (26.48%)
+  Median: 0.2600 (26.00%)
+  Min: 0.0000 (0.00%)
+  Max: 0.6500 (65.00%)
+
+Saving file...
+✅ Saved: python-boilerplate/data/TSLA/monthly/2017_options_pessimistic.csv
+
+
+====================================================================================================
+PROCESSING: 2018_options_pessimistic.csv
+====================================================================================================
+Total rows: 2,936
+Call options: 2,936
+Put options: 0
+
+IV missing before: 488
+Probability ITM missing before: 488
+
+Calculating IV and probability ITM...
+This may take a few minutes...
+
+  Processed 100 / 2,936 rows...
+  Processed 1,100 / 2,936 rows...
+  Processed 2,100 / 2,936 rows...
+
+====================================================================================================
+RESULTS
+====================================================================================================
+IV calculated: 0
+Probability ITM calculated: 0
+
+IV missing after: 488
+IV valid: 2,448 (83.4%)
+
+Probability ITM missing after: 488
+Probability ITM valid: 2,448 (83.4%)
+
+IV Statistics:
+  Mean: 2.3137 (231.37%)
+  Median: 1.3900 (139.00%)
+  Min: 0.5100 (51.00%)
+  Max: 10.0000 (1000.00%)
+
+Probability ITM Statistics:
+  Mean: 0.2442 (24.42%)
+  Median: 0.2200 (22.00%)
+  Min: 0.0000 (0.00%)
+  Max: 0.7200 (72.00%)
+
+Saving file...
+✅ Saved: python-boilerplate/data/TSLA/monthly/2018_options_pessimistic.csv
+
+
+====================================================================================================
+PROCESSING: 2019_options_pessimistic.csv
+====================================================================================================
+Total rows: 2,449
+Call options: 2,449
+Put options: 0
+
+IV missing before: 341
+Probability ITM missing before: 341
+
+Calculating IV and probability ITM...
+This may take a few minutes...
+
+  Processed 100 / 2,449 rows...
+  Processed 1,100 / 2,449 rows...
+  Processed 2,100 / 2,449 rows...
+
+====================================================================================================
+RESULTS
+====================================================================================================
+IV calculated: 0
+Probability ITM calculated: 0
+
+IV missing after: 341
+IV valid: 2,108 (86.1%)
+
+Probability ITM missing after: 341
+Probability ITM valid: 2,108 (86.1%)
+
+IV Statistics:
+  Mean: 2.1630 (216.30%)
+  Median: 1.3450 (134.50%)
+  Min: 0.6000 (60.00%)
+  Max: 10.0000 (1000.00%)
+
+Probability ITM Statistics:
+  Mean: 0.2395 (23.95%)
+  Median: 0.2100 (21.00%)
+  Min: 0.0000 (0.00%)
+  Max: 0.7100 (71.00%)
+
+Saving file...
+✅ Saved: python-boilerplate/data/TSLA/monthly/2019_options_pessimistic.csv
+
+
+====================================================================================================
+PROCESSING: 2020_options_pessimistic.csv
+====================================================================================================
+Total rows: 8,954
+Call options: 8,954
+Put options: 0
+
+IV missing before: 3,660
+Probability ITM missing before: 3,660
+
+Calculating IV and probability ITM...
+This may take a few minutes...
+
+  Processed 100 / 8,954 rows...
+  Processed 1,100 / 8,954 rows...
+  Processed 2,100 / 8,954 rows...
+  Processed 3,100 / 8,954 rows...
+  Processed 4,100 / 8,954 rows...
+  Processed 5,100 / 8,954 rows...
+  Processed 6,100 / 8,954 rows...
+  Processed 7,100 / 8,954 rows...
+  Processed 8,100 / 8,954 rows...
+
+====================================================================================================
+RESULTS
+====================================================================================================
+IV calculated: 1,145
+Probability ITM calculated: 1,145
+
+IV missing after: 2,515
+IV valid: 6,439 (71.9%)
+
+Probability ITM missing after: 2,515
+Probability ITM valid: 6,439 (71.9%)
+
+IV Statistics:
+  Mean: 4.0555 (405.55%)
+  Median: 2.9500 (295.00%)
+  Min: 0.0000 (0.00%)
+  Max: 10.0000 (1000.00%)
+
+Probability ITM Statistics:
+  Mean: 0.2474 (24.74%)
+  Median: 0.1800 (18.00%)
+  Min: 0.0000 (0.00%)
+  Max: 1.0000 (100.00%)
+
+Saving file...
+✅ Saved: python-boilerplate/data/TSLA/monthly/2020_options_pessimistic.csv
+
+
+====================================================================================================
+PROCESSING: 2021_options_pessimistic.csv
+====================================================================================================
+Total rows: 8,855
+Call options: 8,855
+Put options: 0
+
+IV missing before: 2,359
+Probability ITM missing before: 2,359
+
+Calculating IV and probability ITM...
+This may take a few minutes...
+
+  Processed 100 / 8,855 rows...
+  Processed 1,100 / 8,855 rows...
+  Processed 2,100 / 8,855 rows...
+  Processed 3,100 / 8,855 rows...
+  Processed 4,100 / 8,855 rows...
+  Processed 5,100 / 8,855 rows...
+  Processed 6,100 / 8,855 rows...
+  Processed 7,100 / 8,855 rows...
+  Processed 8,100 / 8,855 rows...
+
+====================================================================================================
+RESULTS
+====================================================================================================
+IV calculated: 0
+Probability ITM calculated: 0
+
+IV missing after: 2,359
+IV valid: 6,496 (73.4%)
+
+Probability ITM missing after: 2,359
+Probability ITM valid: 6,496 (73.4%)
+
+IV Statistics:
+  Mean: 2.0593 (205.93%)
+  Median: 1.0800 (108.00%)
+  Min: 0.4400 (44.00%)
+  Max: 10.0000 (1000.00%)
+
+Probability ITM Statistics:
+  Mean: 0.2042 (20.42%)
+  Median: 0.2000 (20.00%)
+  Min: 0.0000 (0.00%)
+  Max: 0.4800 (48.00%)
+
+Saving file...
+✅ Saved: python-boilerplate/data/TSLA/monthly/2021_options_pessimistic.csv
+
+
+====================================================================================================
+PROCESSING: 2022_options_pessimistic.csv
+====================================================================================================
+Total rows: 7,693
+Call options: 7,693
+Put options: 0
+
+IV missing before: 850
+Probability ITM missing before: 850
+
+Calculating IV and probability ITM...
+This may take a few minutes...
+
+  Processed 100 / 7,693 rows...
+  Processed 1,100 / 7,693 rows...
+  Processed 2,100 / 7,693 rows...
+  Processed 3,100 / 7,693 rows...
+  Processed 4,100 / 7,693 rows...
+  Processed 5,100 / 7,693 rows...
+  Processed 6,100 / 7,693 rows...
+  Processed 7,100 / 7,693 rows...
+
+====================================================================================================
+RESULTS
+====================================================================================================
+IV calculated: 6
+Probability ITM calculated: 6
+
+IV missing after: 844
+IV valid: 6,849 (89.0%)
+
+Probability ITM missing after: 844
+Probability ITM valid: 6,849 (89.0%)
+
+IV Statistics:
+  Mean: 1.5186 (151.86%)
+  Median: 0.8700 (87.00%)
+  Min: 0.0000 (0.00%)
+  Max: 10.0000 (1000.00%)
+
+Probability ITM Statistics:
+  Mean: 0.2036 (20.36%)
+  Median: 0.1500 (15.00%)
+  Min: 0.0000 (0.00%)
+  Max: 1.0000 (100.00%)
+
+Saving file...
+✅ Saved: python-boilerplate/data/TSLA/monthly/2022_options_pessimistic.csv
+
+
+====================================================================================================
+PROCESSING: 2023_options_pessimistic.csv
+====================================================================================================
+Total rows: 5,460
+Call options: 5,460
+Put options: 0
+
+IV missing before: 1,017
+Probability ITM missing before: 1,017
+
+Calculating IV and probability ITM...
+This may take a few minutes...
+
+  Processed 100 / 5,460 rows...
+  Processed 1,100 / 5,460 rows...
+  Processed 2,100 / 5,460 rows...
+  Processed 3,100 / 5,460 rows...
+  Processed 4,100 / 5,460 rows...
+  Processed 5,100 / 5,460 rows...
+
+====================================================================================================
+RESULTS
+====================================================================================================
+IV calculated: 52
+Probability ITM calculated: 52
+
+IV missing after: 965
+IV valid: 4,495 (82.3%)
+
+Probability ITM missing after: 965
+Probability ITM valid: 4,495 (82.3%)
+
+IV Statistics:
+  Mean: 0.5990 (59.90%)
+  Median: 0.6100 (61.00%)
+  Min: 0.0000 (0.00%)
+  Max: 1.5600 (156.00%)
+
+Probability ITM Statistics:
+  Mean: 0.2337 (23.37%)
+  Median: 0.0400 (4.00%)
+  Min: 0.0000 (0.00%)
+  Max: 1.0000 (100.00%)
+
+Saving file...
+✅ Saved: python-boilerplate/data/TSLA/monthly/2023_options_pessimistic.csv
+
+
+====================================================================================================
+PROCESSING: 2024_options_pessimistic.csv
+====================================================================================================
+Total rows: 4,902
+Call options: 4,902
+Put options: 0
+
+IV missing before: 997
+Probability ITM missing before: 997
+
+Calculating IV and probability ITM...
+This may take a few minutes...
+
+  Processed 100 / 4,902 rows...
+  Processed 1,100 / 4,902 rows...
+  Processed 2,100 / 4,902 rows...
+  Processed 3,100 / 4,902 rows...
+  Processed 4,100 / 4,902 rows...
+
+====================================================================================================
+RESULTS
+====================================================================================================
+IV calculated: 35
+Probability ITM calculated: 35
+
+IV missing after: 962
+IV valid: 3,940 (80.4%)
+
+Probability ITM missing after: 962
+Probability ITM valid: 3,940 (80.4%)
+
+IV Statistics:
+  Mean: 0.6271 (62.71%)
+  Median: 0.6300 (63.00%)
+  Min: 0.0000 (0.00%)
+  Max: 1.4900 (149.00%)
+
+Probability ITM Statistics:
+  Mean: 0.2211 (22.11%)
+  Median: 0.0300 (3.00%)
+  Min: 0.0000 (0.00%)
+  Max: 1.0000 (100.00%)
+
+Saving file...
+✅ Saved: python-boilerplate/data/TSLA/monthly/2024_options_pessimistic.csv
+
+
+====================================================================================================
+PROCESSING: 2025_options_pessimistic.csv
+====================================================================================================
+Total rows: 6,201
+Call options: 6,201
+Put options: 0
+
+IV missing before: 1,376
+Probability ITM missing before: 1,376
+
+Calculating IV and probability ITM...
+This may take a few minutes...
+
+  Processed 100 / 6,201 rows...
+  Processed 1,100 / 6,201 rows...
+  Processed 2,100 / 6,201 rows...
+  Processed 3,100 / 6,201 rows...
+  Processed 4,100 / 6,201 rows...
+  Processed 5,100 / 6,201 rows...
+  Processed 6,100 / 6,201 rows...
+
+====================================================================================================
+RESULTS
+====================================================================================================
+IV calculated: 42
+Probability ITM calculated: 42
+
+IV missing after: 1,334
+IV valid: 4,867 (78.5%)
+
+Probability ITM missing after: 1,334
+Probability ITM valid: 4,867 (78.5%)
+
+IV Statistics:
+  Mean: 0.6146 (61.46%)
+  Median: 0.6200 (62.00%)
+  Min: 0.0000 (0.00%)
+  Max: 1.4300 (143.00%)
+
+Probability ITM Statistics:
+  Mean: 0.2409 (24.09%)
+  Median: 0.0500 (5.00%)
+  Min: 0.0000 (0.00%)
+  Max: 1.0000 (100.00%)
+
+Saving file...
+✅ Saved: python-boilerplate/data/TSLA/monthly/2025_options_pessimistic.csv
+
+
+====================================================================================================
+SUMMARY
+====================================================================================================
+Files processed: 10
+Total rows: 50,736
+Total IV calculated: 1,280
+Total Probability ITM calculated: 1,280
+Total IV valid: 40,389 (79.6%)
+Total Probability ITM valid: 40,389 (79.6%)
+====================================================================================================
