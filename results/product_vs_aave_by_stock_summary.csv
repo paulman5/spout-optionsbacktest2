@@ -1,0 +1,13 @@
+ticker,strategy,years,mean_net_yield_pct,mean_total_yield_pct,total_liquidations,total_liq_depth_pct,years_beat_aave,pct_years_beat_aave
+AAPL,008pct,3,0.5,0.5,0,0.0,0,0.0
+AAPL,6pct,3,2.0,7.27,7,15.8,2,67.0
+AMZN,6pct,3,10.61,10.61,0,0.0,3,100.0
+GOOG,008pct,3,0.5,0.5,0,0.0,0,0.0
+GOOG,6pct,3,-5.23,10.28,8,46.54,2,67.0
+META,008pct,3,0.74,0.74,0,0.0,0,0.0
+META,6pct,3,-5.0,14.22,9,57.65,1,33.0
+MSFT,008pct,3,0.41,0.41,0,0.0,0,0.0
+MSFT,6pct,3,-2.76,8.17,9,32.8,1,33.0
+NVDA,008pct,3,1.24,1.24,0,0.0,0,0.0
+NVDA,6pct,3,750.59,758.57,6,23.94,2,67.0
+TSLA,008pct,3,1.91,1.91,0,0.0,0,0.0

@@ -1,0 +1,2 @@
+ticker,total_periods,total_liquidation_loss,total_aave_interest,net_savings,liquidation_count,liquidation_rate,better_off_with_covered_calls
+NVDA,98,1.3499999999999943,21.4375,20.087500000000006,1,1.0204081632653061,True

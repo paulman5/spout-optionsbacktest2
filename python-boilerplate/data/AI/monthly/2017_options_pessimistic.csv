@@ -1,5 +1,5 @@
-ticker,date_only,expiration_date,underlying_symbol,option_type,strike,volume,open_price,close_price,high_price,low_price,transactions,window_start,days_to_expiry
-O:AI170120C00012500,2016-12-20,2017-01-20,AI,C,125.0,1,3.0,3.0,3.0,3.0,1,1482210000000000000,31
-O:AI170120C00015000,2016-12-21,2017-01-20,AI,C,150.0,46,0.65,0.7,0.72,0.5,13,1482296400000000000,30
-O:AI170120C00015000,2016-12-22,2017-01-20,AI,C,150.0,30,0.6,0.65,0.7,0.6,5,1482382800000000000,29
-O:AI170120C00015000,2016-12-23,2017-01-20,AI,C,150.0,70,0.65,0.65,0.65,0.6,6,1482469200000000000,28
+ticker,date_only,expiration_date,underlying_symbol,option_type,strike,volume,open_price,close_price,otm_pct,ITM,premium,premium_yield_pct,premium_low,premium_yield_pct_low,high_price,low_price,transactions,window_start,days_to_expiry,time_remaining_category,underlying_open,underlying_close,underlying_high,underlying_low,underlying_spot,underlying_close_at_expiry,underlying_high_at_expiry,underlying_spot_at_expiry,fedfunds_rate,mid_price,high_yield_pct,implied_volatility,probability_itm
+O:AI170120C00012500,2016-12-20,2017-01-20,AI,C,125.0,1,3.0,3.0,,,,,,,3.0,3.0,1,1482210000000000000,31,,,,,,,,,,,,,,
+O:AI170120C00015000,2016-12-21,2017-01-20,AI,C,150.0,46,0.65,0.7,,,,,,,0.72,0.5,13,1482296400000000000,30,,,,,,,,,,,,,,
+O:AI170120C00015000,2016-12-22,2017-01-20,AI,C,150.0,30,0.6,0.65,,,,,,,0.7,0.6,5,1482382800000000000,29,,,,,,,,,,,,,,
+O:AI170120C00015000,2016-12-23,2017-01-20,AI,C,150.0,70,0.65,0.65,,,,,,,0.65,0.6,6,1482469200000000000,28,,,,,,,,,,,,,,
