@@ -2,3 +2,10 @@
 *.db
 *.sqlite
 *.sqlite3
+
+# Large intermediate aggregates (can be regenerated)
+python-boilerplate/src/backtesting/data/expiration_metadata_*.csv
+python-boilerplate/src/backtesting/data/expiration_metadata_*.parquet
+python-boilerplate/src/backtesting/data/options_day_aggs_*.csv
+python-boilerplate/src/backtesting/data/options_day_aggs_*.parquet
+python-boilerplate/src/backtesting/data/options_temp_*.duckdb
