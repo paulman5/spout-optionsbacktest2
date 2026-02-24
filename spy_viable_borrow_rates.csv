@@ -1,0 +1,3 @@
+scenario,contracts,success_rate_pct,total_premiums,total_rollover_costs,net_premiums,loan_amount,effective_borrow_rate_pct,annualized_borrow_rate_pct,rollover_cost_pct_of_premium
+Positive Net Premium,258,71.27071823204419,280.4,52.92,227.48000000000002,159.236,33.23369087392298,404.6046114540824,18.87303851640514
+Profitable Rollovers,258,71.27071823204419,280.4,52.92,227.48000000000002,159.236,33.23369087392298,404.6046114540824,18.87303851640514

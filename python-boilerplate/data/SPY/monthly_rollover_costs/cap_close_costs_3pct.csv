@@ -1,0 +1,6 @@
+year,expiration_date,entry_date,entry_spot,strike,expiry_spot,premium,ticker,cross_date,close_cost,close_high,source
+2017,2018-01-19,2017-12-18,268.6,280.0,280.41,0.1,O:SPY180119C00280000,,0.41,0.41,intrinsic_at_expiry
+2019,2019-02-15,2019-01-14,258.3,277.0,277.41,0.16,O:SPY190215C00277000,,0.41,0.41,intrinsic_at_expiry
+2022,2022-08-19,2022-07-18,389.09,425.0,425.26,0.37,O:SPY220819C00425000,,0.26,0.26,intrinsic_at_expiry
+2023,2023-06-16,2023-05-15,413.43,440.0,443.6078,0.15,O:SPY230616C00440000,,3.6078,3.6078,intrinsic_at_expiry
+2023,2023-12-15,2023-11-13,441.33,469.0,470.7,0.18,O:SPY231215C00469000,,1.7,1.7,intrinsic_at_expiry
